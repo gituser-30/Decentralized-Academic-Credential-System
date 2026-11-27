@@ -1,0 +1,7 @@
+@"
+node_modules/
+artifacts/
+cache/
+coverage/
+.env
+"@ | Out-File -FilePath .gitignore -Encoding utf8
